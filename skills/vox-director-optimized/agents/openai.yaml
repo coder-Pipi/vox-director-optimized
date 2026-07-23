@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vox Director Optimized"
+  short_description: "Narration-first Vox paper-collage video workflow"
+  default_prompt: "Use $vox-director-optimized to turn my topic into an approval-gated paper-collage video project."
