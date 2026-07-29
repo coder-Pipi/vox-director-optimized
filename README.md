@@ -17,10 +17,33 @@ The workflow is narration-first: approve the script, lock timing to measured spe
 
 ## Install
 
-Copy the complete skill directory into your Codex skills folder:
+### Option 1: Git clone
 
 ```bash
+git clone https://github.com/coder-Pipi/vox-director-optimized.git
+cd vox-director-optimized
+mkdir -p ~/.codex/skills
 cp -R skills/vox-director-optimized ~/.codex/skills/
+```
+
+Run the copy command only after entering the cloned repository.
+
+### Option 2: Download ZIP
+
+1. Click the green **Code** button on this repository page.
+2. Select **Download ZIP**.
+3. Extract `vox-director-optimized-main.zip`.
+4. Locate `skills/vox-director-optimized`.
+5. Copy the complete inner `vox-director-optimized` folder into `~/.codex/skills/`.
+6. Restart Codex.
+
+> The Skill is stored inside the repository's `skills/` directory. Copy the complete inner
+> `vox-director-optimized` folder—not only `SKILL.md`, and not the whole repository folder as one Skill.
+
+Verify that this file exists after installation:
+
+```text
+~/.codex/skills/vox-director-optimized/SKILL.md
 ```
 
 Restart Codex if the skill is not discovered immediately. Invoke it explicitly with:
