@@ -17,10 +17,33 @@
 
 ## 安装
 
-把完整的 Skill 文件夹复制到 Codex 的 Skills 目录：
+### 方法一：使用 Git 克隆
 
 ```bash
+git clone https://github.com/coder-Pipi/vox-director-optimized.git
+cd vox-director-optimized
+mkdir -p ~/.codex/skills
 cp -R skills/vox-director-optimized ~/.codex/skills/
+```
+
+复制命令必须在进入仓库目录后执行。
+
+### 方法二：下载 ZIP
+
+1. 点击仓库页面右上方绿色的 **Code** 按钮。
+2. 选择 **Download ZIP**。
+3. 解压 `vox-director-optimized-main.zip`。
+4. 找到里面的 `skills/vox-director-optimized`。
+5. 把完整的 `vox-director-optimized` 文件夹复制到 `~/.codex/skills/`。
+6. 重启 Codex。
+
+> Skill 位于仓库的 `skills/` 二级目录。需要复制里面完整的
+> `vox-director-optimized` 文件夹，不能只复制 `SKILL.md`，也不要把整个仓库目录直接当成 Skill。
+
+安装后应当能够找到：
+
+```text
+~/.codex/skills/vox-director-optimized/SKILL.md
 ```
 
 如果没有立即出现，可以重启 Codex。使用时可以直接说：
